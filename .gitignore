@@ -1,0 +1,16 @@
+.env
+.env.*
+
+logs/
+*.log
+
+__pycache__/
+*.py[cod]
+.Python
+build/
+downloads/
+lib/
+var/
+
+env/
+.vscode/
